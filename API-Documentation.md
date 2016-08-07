@@ -6,14 +6,14 @@ To avoid team members working on the front-end from having to write their own xh
 
 # Users
 ## The `user` object
-When passing user data to and from the API, use these *exact* keys.
+When passing user data to and from the API, use these *exact* keys. In postgres the keys are stored using snake case, you should use camel when writing javascript.
 ```javascript
 {
   name: 'Rory',
   email: 'rory@rory.com',
   postcode: 'E2 0YB',
-  facebook_id: '12343445',
-  profile_img_url: 'https://facebook-images/blah1234.jpg',
+  facebookId: '12343445',
+  profileImgUrl: 'https://facebook-images/blah1234.jpg',
   lat: '51.5295460939963', //not used by addUser() or updateUser()
   lng: '-0.0423161603498166' //not used by addUser() or updateUser()
 }
@@ -28,9 +28,9 @@ When passing user data to and from the API, use these *exact* keys.
 ## updateUser
 `updateUser(userId, userUpdate, callback)`, takes a `userId` integer (for the user you wish to update) and a `userUpdate` object which contains all the fields you wish to update. The callback must be in the `(err, response)` form.
 
-### `userUpdate` object Example
+### `userUpdate` object example
 ```javascript
- /* User record to be edited
+ /* User record to be edited in database
  {
     id: 22,
     name: 'Steve',
@@ -66,15 +66,15 @@ updateUser(22, exampleUpdate, (err, response) => {
 
 # Items
 ## The `item` object
-When passing item data to and from the API, use these *exact* keys.
+When passing item data to and from the API, use these *exact* keys. In postgres the keys are stored using snake case, you should use camel when writing javascript.
 ```javascript
 {
   title: 'My crappy sofa',
   description: 'This is the worst sofa that the world has ever seen. It\'s seriously gross',
   postcode: 'E2 0YB',
   category: 'furniture',
-  image_url: 'https://image-hosting-website/blah1234.jpg',
-  user_id: '12', //Taken from JSON Web Token/Cookie
+  imageUrl: 'https://image-hosting-website/blah1234.jpg',
+  userId: '12', //Taken from JSON Web Token/Cookie
   lat: '51.5295460939963', //not used by addItem() or updateItem()
   lng: '-0.0423161603498166' //not used by addItem() or updateItem()
 }
