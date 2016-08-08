@@ -1,8 +1,8 @@
 
 
-![login](./.images/login_highlighted.png)
-![sigup](./.images/sigup_highlighted.png)
-![homepage](./.images/homepage_highlighted.png)
-![results](./.images/result_page_highlighted.png)
-![search results](./.images/searchResults_highlighted.png)
-![mapview](./.images/mapview_highlighted.png)
+![login](./.images/login_highlighted copy.png)
+![sigup](./.images/sigup_highlighted copy.png)
+![homepage](./.images/homepage_highlighted copy.png)
+![results](./.images/result_page_highlighted copy.png)
+![search results](./.images/searchResults_highlighted copy.png)
+![mapview](./.images/mapview_highlighted copy.png)
