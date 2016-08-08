@@ -11,7 +11,7 @@ When passing user data to and from the API, use these *exact* keys. In postgres 
 {
   name: 'Rory',
   email: 'rory@rory.com',
-  postcode: 'E2 0YB',
+  postcode: 'E2 0SY',
   facebookId: '12343445',
   profileImgUrl: 'https://facebook-images/blah1234.jpg',
   lat: '51.5295460939963', //not used by addUser() or updateUser()
@@ -73,7 +73,7 @@ When passing item data to and from the API, use these *exact* keys. In postgres 
   description: 'This is the worst sofa that the world has ever seen. It\'s seriously gross',
   postcode: 'E2 0YB',
   category: 'furniture',
-  imageUrl: 'https://image-hosting-website/blah1234.jpg',
+  imageUrls: ['https://image-hosting-website/blah1234.jpg', 'https://image-hosting-website/blah2345.jpg'],
   userId: '12', //Taken from JSON Web Token/Cookie
   lat: '51.5295460939963', //not used by addItem() or updateItem()
   lng: '-0.0423161603498166' //not used by addItem() or updateItem()
