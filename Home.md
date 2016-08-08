@@ -3,6 +3,8 @@ Fac-Cycle is FAC8's attempt to recreate and improve www.freecycle.com, a marketp
 
 [Project overview diagram](https://docs.google.com/drawings/d/1c4tZpOe58spH8NSD4-6zTL5uhMLUF4-XOoRMCMQjDFo/edit?usp=sharing)
 
+[Store state management diagram](https://docs.google.com/drawings/d/1RES9Xv2XWyJRhy-Dd3AcFdUT_6cMPFQ8CzfBFIDDY7k/edit?usp=sharing)
+
 ## Get started with this repo
 
 ### Install dependancies
