@@ -11,7 +11,7 @@ When passing user data to and from the API, use these *exact* keys. In postgres 
 {
   name: 'Rory',
   email: 'rory@rory.com',
-  postcode: 'E2 0YB',
+  postcode: 'E2 0SY',
   facebookId: '12343445',
   profileImgUrl: 'https://facebook-images/blah1234.jpg',
   lat: '51.5295460939963', //not used by addUser() or updateUser()
