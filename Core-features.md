@@ -1,14 +1,13 @@
 # Features
 
-## Provisional kill list
+## Kill list
 * Personal dashboard which which allows you to post/ delete old posts
 * Time out for post creation
-* Categories. One category per item
-* No auth other than facebook
+* Categories
 * No deleting or updating items or users
 * No item pages, just thumbnails (like classified in a newspaper)
 * No search bar
-* No sign-up page
+* No sign-up page - just facebook auth
 
 ## Core
 * See listings
