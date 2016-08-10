@@ -31,3 +31,4 @@
 * The process for managing state was more complicated than expected and was not set up until Monday. This slowed the team working on components.
 * Should have focused on deploying something small earlier on.
 * 16 man team is really tough to manage.
+* Pasta was delicious.
