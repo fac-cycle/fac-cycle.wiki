@@ -32,3 +32,5 @@
 * Should have focused on deploying something small earlier on.
 * 16 man team is really tough to manage.
 * Pasta was delicious.
+* "Do not spend ten weeks complaining about gitter then refuse to use the slack channel I set up!" - Anon
+* It was difficult dealing with variable attendance levels.
