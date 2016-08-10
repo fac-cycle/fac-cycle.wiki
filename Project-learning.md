@@ -2,22 +2,27 @@
 ## Day 1 - Wed
 * Looked at freecycle together as a group to get an understanding of what it is and how we might be able to improve it.
 * Split into working groups to decide on features/APIs, tech-stack, design and code reviewers
+
 ## Day 2 - Thu
 * Started setting up continuous integration environment
 * Set up basic server and helper functions
+
 ## Day 3 - Fri
 * Issues with CI/ people's local postgres slowed down progress
 * Started writing react components
 * Started developing the 'store' model for managing state in the front-end
+
 ## Day 4 - Mon
 * Started implementing store model for managing state
 * Work on facebook api for auth
 * Continued work on components slowed by lack of understanding of 'store' and inability to run dev server
+
 ## Day 5 - Tue
 * Refocus of project on new key features with an aim to have something deployed to heroku ASAP
 * Continued work on state management in the front-end
 * Work on styling the components
 * Realised that there were some issues with tests and database that took a long time to resolve
+
 ## Day 6 - Wed
 * Work on management of state, auth and react router
 * Work on styling home and login pages
