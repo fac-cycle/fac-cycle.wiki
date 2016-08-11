@@ -41,3 +41,4 @@
 * "Do not spend ten weeks complaining about gitter then refuse to use the slack channel I set up!" - Anon
 * It was difficult dealing with variable attendance levels.
 * Hooray for Rory
+* We should have been more agile
