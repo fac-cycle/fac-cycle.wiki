@@ -42,3 +42,6 @@
 * It was difficult dealing with variable attendance levels.
 * Hooray for Rory
 * We should have been more agile
+* Auth is hard but also generic - so you should try to use some seed app that sets all this up for you, so you can concentrate on actually building stuff.
+* Maybe we could have broken the project into multiple smaller, independent projects that could have been combined later
+* 16 People projects encourages a silo mentality
