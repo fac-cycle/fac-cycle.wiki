@@ -28,9 +28,9 @@
 * Work on styling home and login pages
 
 ## Day 7 - Thu
-* 10:00 - 1:30 combine react router with sass
-* 1:30 - 4:00 team meeting at local eatery
-* 4:00 presentation
+* 10:00 - 1:50 combine react router with sass
+* 1:50 - 2:00 presentation
+* 2:00 - 5:00 meeting at local eatery to discuss project learning
 
 
 # Comments
