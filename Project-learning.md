@@ -27,6 +27,12 @@
 * Work on management of state, auth and react router
 * Work on styling home and login pages
 
+## Day 7 - Thu
+* 10:00 - 1:30 combine react router with sass
+* 1:30 - 4:00 team meeting at local eatery
+* 4:00 presentation
+
+
 # Comments
 * The process for managing state was more complicated than expected and was not set up until Monday. This slowed the team working on components.
 * Should have focused on deploying something small earlier on.
